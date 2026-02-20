@@ -757,7 +757,7 @@ problems:
     Use only the variables and constants given in the problem; do not define additional
     constants.'
   parameters: $q;\mu;t;B$
-  functions: ''
+  functions: '':
   solution: $\boxed{\mu-tq^2B/4}$
   type: Other
   index: 32
