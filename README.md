@@ -8,6 +8,12 @@ license: mit
 
 This repository contains a collection of condensed matter physics benchmark problems designed for evaluating Large Language Models (LLMs) on scientific reasoning tasks.
 
+## Reproduce the Harbor comparison
+
+This fork adds the [paired evaluation scripts](harbor-parity/RUN.md) for [Harbor adapter #110](https://github.com/harbor-index/adapters/pull/110). The [original query and scoring code](https://github.com/JamesRoggeveen/cmt_benchmark_data/tree/c1141831af337724a4a47f66f2410c525c861b66) is unchanged. The scripts fetch that revision by hash and use the corrected 50-question v2.1.0 dataset.
+
+Start in a clean copy of `harbor-parity/`. Follow [Prepare without inference](harbor-parity/RUN.md#prepare-without-inference) to check the original request payloads against the adapter before using an API key. The [saved results](https://huggingface.co/datasets/TrickyRex/cmt-benchmark-parity-experiments/tree/cdddb1d851aa1901a0afd9dbe5a890f46ac1f4d7/adapters/cmt-benchmark) include all three rounds per side and a separate preliminary run. The scripts reproduce the measured versions. The adapter PR also records the subsequent verifier checks.
+
 ## Building
 Save `.csv` file exported from Google Sheet to `raw_csv` folder and run `csv_to_yaml.py` to convert all of the `.csv` file sto `.yaml`. Then push the changes to remote and the `.yaml` file will automatically be converted to `.jsonl` and pushed to an anonymized HF repository.
 

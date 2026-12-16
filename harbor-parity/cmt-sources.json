@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/JamesRoggeveen/cmt_benchmark_data",
+  "commit": "c1141831af337724a4a47f66f2410c525c861b66",
+  "git_blob_sha1": {
+    "src/cmtbench/__init__.py": "88d8027a331882ac657eed88ec5a4bcbd9389f71",
+    "src/cmtbench/config/model_config.json": "918a01673c34cc27473e6561ddcc1e95ff90f662",
+    "src/cmtbench/evaluator.py": "01c0f6cb38175bbc7e51f83126c735c68ee97bea",
+    "src/cmtbench/parser.py": "d6190228ebb39b8516d6f7d14925ea666d3d7a31",
+    "src/cmtbench/parser_rules.py": "f40bfb0a2ed678bf5c4a58c669dcb089a3221207",
+    "src/cmtbench/query.py": "8f72d2dc88dcaae669b0ebb1d5cce1b61d1b4699",
+    "scripts/evaluate.py": "7eb51d2b2fea54bcf5eabc44f1731c2a9746caef"
+  },
+  "dataset": "CMTBenchmark/cmt_benchmark",
+  "dataset_revision": "35e1697c9ae50f7eba63762113aeb6d98964f245",
+  "dataset_file": "cmt_data.jsonl",
+  "dataset_sha256": "52d029110dc8d315b3af5be3cff7e526f564365f0f8f4ae24dd4c93e539955b4"
+}

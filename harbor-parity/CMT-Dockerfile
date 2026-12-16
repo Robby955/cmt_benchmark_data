@@ -1,0 +1,2 @@
+FROM python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+RUN python -m pip install --no-cache-dir --only-binary=:all: "numpy==2.2.5" "sympy==1.13.3" "regex==2024.11.6" "pyyaml==6.0.2" "openai==1.73.0" "google-genai==1.13.0" "anthropic==0.68.0" "python-dotenv==1.1.1" "tqdm==4.67.1"
